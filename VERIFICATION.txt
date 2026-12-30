@@ -1,0 +1,876 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib v4.36.0
+126 modules. 489 axiom reports. 466 distinct declarations checked.
+Replayed separately using leanchecker -v. Exit code 0 for each module.
+Allowed logical dependencies: propext, Classical.choice, Quot.sound.
+
+AdverseNoise.lean  SHA256 5f9046e3054e0707fb7e5795fb75eb8f3f2aef06e9dff25c4b74941cef15f4fd
+replaying AdverseNoise
+'SignedWalk.Circle.Radix.AdverseNoise.pair_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.poles_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.up_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.up_winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.obs_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.planar_of_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.all_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.stretch_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.D_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.D_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.winning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.collision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AngleScale.lean  SHA256 d78a2bc429d9034f78ce74f24f436b5a2326f19ae1364b181d50ba398edea640
+replaying AngleScale
+'SignedWalk.Circle.AngleScale.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.AngleScale.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.AngleScale.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.AngleScale.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bars.lean  SHA256 81a73229d82731eeee7ae8dbb008560a38066c917cd286bef016fbf2bda087d4
+replaying Bars
+'SignedWalk.Circle.Bars.chain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.chain_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.half_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.framework_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.framework_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.distinct_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.simplex_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.spatial_code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BarsLabels.lean  SHA256 19b8d61b091684dbdc629bc753c63847bae346861005dde59c19ac33a9485e4f
+replaying BarsLabels
+'SignedWalk.Circle.Bars.no_auxiliary_collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.favourable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BarsPoles.lean  SHA256 979055ffc83e59b76b22cb2045d6eb7cfae01cff8efbc887caadb6ef3528cc21
+replaying BarsPoles
+'SignedWalk.Circle.Bars.all_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.strict_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BarsRigidity.lean  SHA256 28cbbb0aaa38fb00b788fa3af12c3581310a5da2374a21c065c62fe9c2e567f9
+replaying BarsRigidity
+'SignedWalk.Circle.Bars.det_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.framework_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Bars.spatial_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BinaryData.lean  SHA256 08fc65761412d55bab3fe32e80f1804bf49a13031d67307aa78960eb300a50a0
+replaying BinaryData
+'SignedWalk.Circle.Radix.Size.heightQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.binary_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BitRotCode.lean  SHA256 7fbc1af18b2d2953ac4b00a2f97a5ba086f3b1ff793055e4a8e6ec37778977ae
+replaying BitRotCode
+'SignedWalk.Circle.Radix.Size.encoded_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.E_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.chord_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.encoded_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BitRotHeight.lean  SHA256 1ca0223e4580af4038bc0024ca7e606a7bf4af8ca4f6f6d677676236ab5a59a3
+replaying BitRotHeight
+'SignedWalk.Circle.Radix.Size.prefix_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.den_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.star_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.E_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.bar_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BitRotWalk.lean  SHA256 f17c6935e3093d836c354c54b9ff44d6a795778e0102597f3a4351b9874bf21e
+replaying BitRotWalk
+'SignedWalk.Circle.Radix.Size.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.signed_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.prefix_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BitRotation.lean  SHA256 ad70f8053b9c7ace3f5ea36f20da6c7420c97973e1c8c11fc1bab5cec3d69fcb
+replaying BitRotation
+'SignedWalk.Circle.Radix.Size.Coords.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Root.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.common_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Census.lean  SHA256 a6cd458b440b671498cea4d2d34c980786ef6b9fbb35d4694ef97276943f1f8c
+replaying Census
+'Codes.Graph.Census.letters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.Census.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Certificate.lean  SHA256 e162ff7bfd26f6792d3277c27a9c19501fe0932231348908a4c15995fcf79b04
+replaying Certificate
+'SignedWalk.Circle.Radix.Edge.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Circle.lean  SHA256 f7586cc520c5621009e50e5d19ab32e2d2840343473a4d7edfbbec793761fd61
+replaying Circle
+
+
+Codes.lean  SHA256 3351f00319aa25e0399f9efd4ae8f25e16d794c3f73bed0d292f11ed40afe4a9
+replaying Codes
+'Codes.cert_iff' depends on axioms: [propext, Quot.sound]
+'Codes.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.total_ref' depends on axioms: [propext, Quot.sound]
+'Codes.returns_iff' depends on axioms: [propext, Quot.sound]
+'Codes.orient_iff' depends on axioms: [propext, Quot.sound]
+
+CodesAdverse.lean  SHA256 be3507f6d9c972e90d34c6ca610094567943fb8c5417bb59c0e46021185e5f04
+replaying CodesAdverse
+'Codes.Graph.adverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.stream_ok' does not depend on any axioms
+
+CodesBridge.lean  SHA256 a5fc540269f94e77be807295f791713a8aa4bff4e298a137bb7e986e3f6f612f
+replaying CodesBridge
+'Codes.Graph.same_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.neg_returns' depends on axioms: [propext, Quot.sound]
+'Codes.Graph.actual_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.rotations_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CodesForest.lean  SHA256 f213833dab1461ad43f536b203f185446c594fc1a81a097ca6ad58a936a597ab
+replaying CodesForest
+'Codes.Graph.necessary' depends on axioms: [propext, Quot.sound]
+'Codes.Graph.keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.refine_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CodesGraph.lean  SHA256 09d60760facf31c9f6bdbf564e57daa27c0eafe73c1418fbe95ec2f0c6fc246a
+replaying CodesGraph
+'Codes.Graph.formula_iff' depends on axioms: [propext, Quot.sound]
+'Codes.Graph.assign_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.models_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CodesMatrix.lean  SHA256 d4a967de09c64093a608aaf2c800f05239a5ece837b8324afc34d12acf2f8311
+replaying CodesMatrix
+'Codes.col_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.outCol_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.row_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.output_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.mask_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.mask_output_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CodesOrders.lean  SHA256 c5eae71d665d66eb9e3e4cc77ff67fa6efec58e86e998e2f2d40ab3acf62ea35
+replaying CodesOrders
+'Codes.Graph.block_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CodesReturn.lean  SHA256 3c64a4ad293253f3fc24c419994088a3bf0e088345fd020468ae95649194ea9b
+replaying CodesReturn
+'Codes.Graph.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.return_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.private_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.Graph.column_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CodesTotals.lean  SHA256 97b69d88f56317a5b6e7c327578fde903a0ad6e59d524e241d5b348189895f23
+replaying CodesTotals
+'Codes.sum_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Codes.block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CollisionTheorem.lean  SHA256 2763c1eff053d8ebc8ad82b495ad73b2a373fdb26c11d0a0ed97b5cd81bf00eb
+replaying CollisionTheorem
+'SignedWalk.Circle.Radix.Physical.same_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.full_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Collisions.lean  SHA256 ef318b183a84cf4d0bc04a6bfe1f7c0bfd99c48f0c43018ff49c003e97cd1d5a
+replaying Collisions
+'SignedWalk.Circle.AngleScale.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.full_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.Flex.encoded_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.AdverseNoise.all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CollisionsVerified.lean  SHA256 1224338640c54b925e0ebdd281ff487fc5fe4ea186d750e7c871941ba8789b6d
+replaying CollisionsVerified
+'SignedWalk.Circle.Radix.Physical.polynomial_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.binary_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.actual_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.real_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.error_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.near_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.variable_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.NoiseSup.supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.NoiseSup.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Columns.lean  SHA256 d4140204be30b1725d228a4b3a286078596b06dc3fc8b97a8ad3fbc70755c94a
+replaying Columns
+'SignedWalk.Circle.Radix.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ConstructionVerified.lean  SHA256 a1ddb08f28c1ebc19fba38f464cd3245eafcb5c101e6a769c2c0a17c745aa457
+replaying ConstructionVerified
+'SignedWalk.Circle.Radix.DTree.construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.placementEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.decoded_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.launch_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.safeguards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Coordinates.lean  SHA256 af37276be23d4c1a0d576ef204612c4882fab1a95467243fd5948f5ec7572146
+replaying Coordinates
+'SignedWalk.Circle.Hull.coord_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.same_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.coord_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.spatial_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.vertices_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.translate_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.matrix_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.alt_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.fac_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CoordinatesCuts.lean  SHA256 312d84ca33d65859b426030ab0195696a26e833d7d7fa0bcde226192591332c0
+replaying CoordinatesCuts
+'SignedWalk.Circle.Hull.piece_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.piece_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.blocks_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.piece_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.halves_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CoordinatesDet.lean  SHA256 596b1abd08f6d831e4b46c032eb6299d76e568b5d8e9caaee91d8cbba96b5157
+replaying CoordinatesDet
+'SignedWalk.Circle.Hull.det_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.det_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.det_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CoordinatesFinite.lean  SHA256 00d7f82cdb7297fb78b28436ff62d2a96141460a6668623a8a36899b6837a20a
+replaying CoordinatesFinite
+'SignedWalk.Circle.Hull.simplex_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.pole_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.coordVertices_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.spatial_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.same_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.simplex_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CoordinatesHull.lean  SHA256 4ce7b8f9cd60534697aa7ebecc111b0ff7a00abaa27b906126dd98cc092edfd7
+replaying CoordinatesHull
+'SignedWalk.Circle.Hull.spatial_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.spatial_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.translate_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.simplex_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CostBuild.lean  SHA256 a1727bd81b8c166f933c034542b63047f3b857305a99ebd5fdb60b0b2396221c
+replaying CostBuild
+'SignedWalk.Circle.Radix.Size.Work.k_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.same_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CostExec.lean  SHA256 1d7d401ba58888567b8033e0f8579bef9fc8ee3db3051d58724fb9c5b4004746
+replaying CostExec
+'SignedWalk.Circle.Radix.Size.Work.emit_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.assemble_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.launch_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CostGenerate.lean  SHA256 f81c4ea124efc05501927437dec47be1564ef4c918b5a6b2e4b9b5e3f9cebfa3
+replaying CostGenerate
+'SignedWalk.Circle.Radix.Size.Work.bank_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CostMachine.lean  SHA256 580714d50bc4fd6dab04167ca5bcf99150b32e52f41f9d1528098b417ac804d4
+replaying CostMachine
+'SignedWalk.Circle.Radix.Size.Work.tariff_spec' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.Op.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.Op.len' depends on axioms: [propext]
+
+CostPacket.lean  SHA256 60543e905e63b7f191dda4ed3654f629e2f842363bcd6051b058e5e9ddb024cd
+replaying CostPacket
+'SignedWalk.Circle.Radix.Size.Work.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.packet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.safeguards' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CostPost.lean  SHA256 853522277015fbb34cd123f3a39c909217759c84badb900228c1ac91f2308950
+replaying CostPost
+'SignedWalk.Circle.Radix.Size.Work.post_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.level_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.bar_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.fixed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CostPrelude.lean  SHA256 b3c95f354f26211343b768d4306518c2a87d8bb7948ead866462ab468d6c0722
+replaying CostPrelude
+'SignedWalk.Circle.Radix.Size.Work.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.stair_spec' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CostSearch.lean  SHA256 26013dfdb55e318bcf1c28aa2878a3e31414a29e9a9c650be4b48a619d3abead
+replaying CostSearch
+'SignedWalk.Circle.Radix.Size.Work.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CostTotal.lean  SHA256 d107528214e86415b9e9bdcfcdb4dcf636223a11923421ecc736908ead807623
+replaying CostTotal
+'SignedWalk.Circle.Radix.Size.Work.words_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.post_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.slots_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.Work.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Count.lean  SHA256 8e0c304d1d26988b547c009652b8216adeca94a7ae2347aefe56462fef5f6d30
+replaying Count
+'SignedWalk.Circle.Radix.Edge.picked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.exact_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.cardinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DTree.lean  SHA256 a6a931bb023ed3109a78349116276f323d0eb7a0de3a3539483d85f8453a5260
+replaying DTree
+'SignedWalk.Circle.Radix.DTree.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.length_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.length_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DTreeConstruction.lean  SHA256 56eb9372b87329d477e19989a4ed3452a3b0e23da517a0914ef20df72a112f0e
+replaying DTreeConstruction
+'SignedWalk.Circle.Radix.DTree.one_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DTreeCount.lean  SHA256 05538f47d868d20a5fe3fdc7493d6887cd6b3a9bd5342895f8a91b9d664a90df
+replaying DTreeCount
+'SignedWalk.Circle.Radix.DTree.card_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DTreeFlex.lean  SHA256 545d414b213c90e35216802fec33a1df51c03bcbfba0b4837dac15f94bb9c024
+replaying DTreeFlex
+'SignedWalk.Circle.Radix.DTree.motion_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DTreeMetric.lean  SHA256 261a4352f2927481493326a10c3dd483670d3e83a447b0637590f1ed1e819551
+replaying DTreeMetric
+'SignedWalk.Circle.Radix.DTree.polar_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.root_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.measured_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.placementEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DTreeSimplex.lean  SHA256 33753ecd067f4fed2342b582b54ac3b846f764fc1a4c05c45cfd7df7c70cfd7e
+replaying DTreeSimplex
+'SignedWalk.Circle.Radix.DTree.independent_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.DTree.simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DataProof.lean  SHA256 da3a159cbad9c987de555cc81c78176173d8ddb5a9e1ac4f75faeb5c860c4f18
+replaying DataProof
+'SignedWalk.Circle.Radix.Input.predicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.cancel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Direct.lean  SHA256 ded9aa88f1a35cd71ae1cd28ea720064fc09982b74c01c76f941e8da7728a5cd
+replaying Direct
+
+
+DirectAnchor.lean  SHA256 3317d2576f3a2b847a5ef36eed1ee8c9ee137a21bb868ef7d8cdb9e1b576d9b9
+replaying DirectAnchor
+'SignedWalk.Circle.Direct.direct_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.unique_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.proper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DirectBase.lean  SHA256 069889c0273d09618ad871685961bc4539c1fbb4f22ca08369cca43629c52433
+replaying DirectBase
+
+
+DirectIsometry.lean  SHA256 8649a1e5a4f6b6fa7bed6028ec1c080dae2bd2c29b109d5405cfedc562967b8d
+replaying DirectIsometry
+'SignedWalk.Circle.Direct.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DirectOrientation.lean  SHA256 749f43972d542a70b1c267fbfeeddad810e61b44b5dbf5d34ec6a47c6c96efc0
+replaying DirectOrientation
+'SignedWalk.Circle.Direct.det_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.Signed.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DirectQuotient.lean  SHA256 47b0f5d23c95ad470c044ff2d9b2bcf5ba0093a1a81662896acb28aabd26e8be
+replaying DirectQuotient
+'SignedWalk.Circle.Direct.fixed_related' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.put_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DirectVolume.lean  SHA256 bbaa84230153b7ccd86352b75cb97e951861f5ce46dcedd7b0025de0b1eefec8
+replaying DirectVolume
+'SignedWalk.Circle.Direct.volume_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EdgeLevels.lean  SHA256 5765b126df18459508933e5be6f3cd77638061e0bcd93663aa38a6cf3fb5ffcd
+replaying EdgeLevels
+'SignedWalk.Circle.Radix.Edge.keyed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Encoder.lean  SHA256 cd2d046731a58a455ae7af2d9c9f89a0e39a0038163313b4450dd90ed6248d86
+replaying Encoder
+'SignedWalk.Circle.Radix.Code.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Code.encoded_winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Equal.lean  SHA256 d95050484707e3d25224b8ac4943b53395b327138b376d59996ca9c2e8f84dc8
+replaying Equal
+'SignedWalk.Circle.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Fibre.lean  SHA256 c6866ecc44f85e1f8695e86efbe3ee241f3e52c8b5cbe78b34315dcc1bfe074a
+replaying Fibre
+'SignedWalk.Circle.Radix.Code.physical_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Code.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FlexBase.lean  SHA256 a539205d256e77a64ded7b44ae78fbe8589b7d48adfa3953660d8172e0b6fb8a
+replaying FlexBase
+'SignedWalk.Circle.Direct.Flex.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.Flex.simplex_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.Flex.anchor_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FlexMotion.lean  SHA256 d626d8a4096d7a17f348cd8a53ea3fe8eb0b4bb7c6dc69517f7bcb4012792e40
+replaying FlexMotion
+'SignedWalk.Circle.Direct.Flex.fixed_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.Flex.pinned_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.Flex.fixed_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FlexRigidity.lean  SHA256 5ca9201f482e3452163d5b2f1dcab9aed053ae563ee6eca9018eb77f841a42c1
+replaying FlexRigidity
+'SignedWalk.Circle.Direct.Flex.first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.Flex.free_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.Flex.encoded_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Forest.lean  SHA256 40b2d10ae1dea21c42932c185acb6c679322f783e731e971ef0149076a6d46d2
+replaying Forest
+'SignedWalk.Circle.Radix.Edge.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.no_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Hull.lean  SHA256 1fb18f7c5ce66b08f6025cf1360d21865ea989466e8deea4e8fb786c06f492f9
+replaying Hull
+'SignedWalk.Circle.Hull.favourable_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.unfavourable_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.strict_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullArea.lean  SHA256 da3c9d745588fb23af90fe00d9d336cdd6380a4b3b0c72b9f0bfa00365ce5794
+replaying HullArea
+'SignedWalk.Circle.Hull.split_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.pack_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.half_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.half_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullCenter.lean  SHA256 8f8c7a2f962423e6bc143f501fa7111a04dad1425451834043bba687981b2f86
+replaying HullCenter
+'SignedWalk.Circle.Hull.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.actual_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.actual_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullCertificate.lean  SHA256 ea6a82e11f7908adc70fd7da75194f2c9a1de1ece0a9d5caafc04bcd264b1327
+replaying HullCertificate
+'SignedWalk.Circle.Hull.blocks_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.intersection_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.intersection_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.geometric_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullCover.lean  SHA256 c4e9c49e13970fd670f6a6fe3b096e1e53055ac17eb246899ed6163f11d968e3
+replaying HullCover
+'SignedWalk.Circle.Hull.strip_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.cover_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.cover_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullFan.lean  SHA256 b7a33be07bbc80d6ae61957a7f966234eb1da71d673c7192a22c3f1f4e02da2d
+replaying HullFan
+'SignedWalk.Circle.Hull.split_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.sector_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.half_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.coneFan_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.diamond_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.scaled_favourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.scaled_unfavourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullJoin.lean  SHA256 7a7cb0b73c70f906eb99370d90b6e8b1966eb6b9a0a9ace30cc1c9e66403da2a
+replaying HullJoin
+'SignedWalk.Circle.Hull.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.join_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.join_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.lift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.lift_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullLift.lean  SHA256 09d4534a7d7a9c73e9209e38336a14f91ad96f27fb9a2a911f2f068f48d46e5c
+replaying HullLift
+'SignedWalk.Circle.Hull.lap_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.joined_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.joined_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.fan_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.factor_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullPoles.lean  SHA256 469dec3a3308082abffddcd18e1ee31120dc3478ce8065331c55ae050f3d1c47
+replaying HullPoles
+'SignedWalk.Circle.Hull.poles_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.scaled_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.concrete_factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullScale.lean  SHA256 85e37d4e49462b72b9d966ebba1945bf36f786985df1e99998d45e06c993d93c
+replaying HullScale
+'SignedWalk.Circle.Hull.fanVol_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.scaled_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.remove_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.physical_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullSectors.lean  SHA256 894cbd4c80cf2069c62505171996e061e0cf1b355543cd88f1d9e94a3252385c
+replaying HullSectors
+'SignedWalk.Circle.Hull.triple_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.insert_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.sector_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+HullTriangles.lean  SHA256 a3ec0449d7bafe20fe01d3c730d28b03e67aa38f088908f2125cf6504bfe03a1
+replaying HullTriangles
+'SignedWalk.Circle.Hull.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.triangle_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Hull.triangles_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+IntegerBars.lean  SHA256 1156b77224586d380d1d421a11eeec490feb6cab352676145752966a63cd5a76
+replaying IntegerBars
+'SignedWalk.Circle.Radix.IntegerBars.encoded_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.encoded_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.omega_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.pole_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.pole_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.threshold_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.one_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.reorder_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.sin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.Rescaled.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.scaled_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.common_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+IntegerBarsHull.lean  SHA256 942e8f00a2384941bbf13f28bf560dfc64a45e1e394896b4029a0ab894526065
+replaying IntegerBarsHull
+'SignedWalk.Circle.Radix.IntegerBars.integer_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+IntegerBarsScale.lean  SHA256 359556e662eb55c4a107cfff3716440d6b928370a0680973ac5a2d398ffa8c7d
+replaying IntegerBarsScale
+'SignedWalk.Circle.Radix.IntegerBars.normalize_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.normalize_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.integer_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.integer_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.all_orders_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.IntegerBars.all_orders_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Invariant.lean  SHA256 e7f9d51e0f26b3be7f8484fc1195c53548f2f6ec807ac2d9b5c47431e4f8d0f2
+replaying Invariant
+'SignedWalk.Circle.Direct.volume_image_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.coordEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.in_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.convex_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Direct.volume_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Joined.lean  SHA256 9de9ca7fed215380498819f62444b59ae5ec682b3d155c86ac4882d21a107009
+replaying Joined
+'SignedWalk.Circle.Radix.Input.exact_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.spatial_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.concrete_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.joined_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.spatial_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.joined_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.flat_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.graph_spatial_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.graph_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.good_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.signed_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.realized_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LebesgueBase.lean  SHA256 0f11979d99413bc0087ab560b79577699159e78a8a71a6d584b7b5c59c2dd058
+replaying LebesgueBase
+'SignedWalk.Euclid.affine_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Euclid.simplex_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Euclid.compact_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Euclid.lower_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Euclid.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Levels.lean  SHA256 482fcfc33885982ac125d3150a82bf0d5fbada3ab939eb1b8aad0b3f3c087420
+replaying Levels
+'SignedWalk.Circle.Radix.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NoiseSup.lean  SHA256 ebed87b1c0315f61d456eacb4e03a8f92089f9b81d21ef40fe637c2e79cb40c3
+replaying NoiseSup
+'SignedWalk.Circle.Radix.NoiseSup.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.NoiseSup.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.NoiseSup.supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.NoiseSup.integer_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.NoiseSup.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.NoiseSup.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Offset.lean  SHA256 ec540aee0db11c06d9c1517f88d229658f16d77137e2b00f258f9290914522a6
+replaying Offset
+'SignedWalk.Circle.Radix.offset_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.nonzero_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PathProof.lean  SHA256 efc884582615854b8590422f6fdb7df7e7bfbae36baca0153bfdd3201c2d78ea
+replaying PathProof
+'SignedWalk.Circle.Radix.Input.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Perturbed.lean  SHA256 f0e3691dc80f939d0e0eb1e4bf1cc5b76bf9832d94603b8ea4dd90b9cb76631f
+replaying Perturbed
+'SignedWalk.Circle.coordinate_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.coordinate_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Physical.lean  SHA256 2f4c8e6b101fd69f536cd7529a2e4c37997bd61e7a38fd061a1b297a3428b299
+replaying Physical
+'SignedWalk.Circle.Radix.Physical.frame_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.project_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.lift_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.lift_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.vertices_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.exact_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.cardinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhysicalCollision.lean  SHA256 5e5e92fef3599bc31c2072919c4710b1914749a877629a36abbc6b2a02bdd55a
+replaying PhysicalCollision
+'SignedWalk.Circle.Radix.Physical.collision_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.all_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.selected_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.selected_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhysicalDirect.lean  SHA256 0d56dd407d285dd062699285fd686b8885ad721324885d285f06087f6b6de3c3
+replaying PhysicalDirect
+'SignedWalk.Circle.Radix.Physical.gap_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.gap_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.along_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.along_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.poleCoord_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.rawPoints_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.verts_pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.classesEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.pinClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.transportClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Polynomial.lean  SHA256 0c62155f1d28be93708f7f9dd1c41a8f83a93470ee41c95992d2ce5911a0ed26
+replaying Polynomial
+'SignedWalk.Circle.Radix.Physical.polynomial_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProdCost.lean  SHA256 d9bf2ec6bcfa946bde334c9299c9f3c4909e3218e449f133a5e24bbcbcf7e818
+replaying ProdCost
+'SignedWalk.Circle.Radix.Size.ProdCost.seed_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.combine_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProdCostCode.lean  SHA256 a6f1435de4bb99da45954898ea56fff5a9478470bb4fd797f3a933bdc006a19a
+replaying ProdCostCode
+'SignedWalk.Circle.Radix.Size.ProdCost.column_length' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.run_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.column_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.column_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProdCostRow.lean  SHA256 dad4d0750761ff99b6bc9b3f3417ce61aae1d79158b422143a2805bb55a001cc
+replaying ProdCostRow
+'SignedWalk.Circle.Radix.Size.ProdCost.row_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.row_length' depends on axioms: [propext, Quot.sound]
+
+ProdCostRows.lean  SHA256 1b1bebe081950d9aa78d32e755b1feca576c97b585ec746c03c45a710eb128f0
+replaying ProdCostRows
+'SignedWalk.Circle.Radix.Size.ProdCost.eval_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.eval_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.eval_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.one_read' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.graph_terms' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.table_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.table_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.table_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.prepare_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.makeColumn_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProdCostStage.lean  SHA256 418c18697df5f436decb705c540adf22daf04a081f6ee60eb26aae2cf2203606
+replaying ProdCostStage
+'SignedWalk.Circle.Radix.Size.ProdCost.lengths' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Size.ProdCost.stage_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RealSets.lean  SHA256 a6c392186229403b0cae83155cee6089df96929d88ce1f0850bda503913f7934
+replaying RealSets
+'SignedWalk.Circle.Radix.Measure.scaled_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Measure.inter_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RigidVolume.lean  SHA256 efa8af68111fc4d7af8eaac4bb735938a0a375b13a79530a96f96b015432d543
+replaying RigidVolume
+'SignedWalk.Circle.Radix.Physical.rawVol_related' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.count_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.all_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.raw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Rotations.lean  SHA256 cbd363d1684e8bfc923173ccd858c6d14727fff807be11de90eb9b844974e450
+replaying Rotations
+'SignedWalk.Circle.Radix.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.turnBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Separation.lean  SHA256 be211b3fa8927636bed8af4c077b82e7c5a66af4043ffd2995695d2471863f48
+replaying Separation
+'SignedWalk.Circle.Radix.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Serial.lean  SHA256 fa8b5d5136e5b7f88780a91113ca2c2ebc9f964225322bb198081e74d3a7001c
+replaying Serial
+'SignedWalk.Circle.Radix.Serial.decode_append' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.injective' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.prefix_free' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.bits_bounded' depends on axioms: [propext, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.encoded_length' depends on axioms: [propext, Quot.sound]
+
+SerialDegree.lean  SHA256 6c5d867ec2402e6b8a029801839fa74c96222ed8756946bea719eb62b0281309
+replaying SerialDegree
+'SignedWalk.Circle.Radix.Serial.degree_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SerialGraph.lean  SHA256 42bc2986f4c162cbb15269bbf5dc1603dd7d07012b899b63c31064e9b3784046
+replaying SerialGraph
+'SignedWalk.Circle.Radix.Serial.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.graph_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SerialPolynomial.lean  SHA256 712e0b59d914da5296cdd2f0c0a269500c8e4a7ecc6d52bd8460884c4f37cab8
+replaying SerialPolynomial
+'SignedWalk.Circle.Radix.Serial.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.decoded_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SerialTable.lean  SHA256 340490430f6f41bad68d2d22774ba15994b53dc21b19124b6cb5fbe41be561a4
+replaying SerialTable
+'SignedWalk.Circle.Radix.Serial.floor_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.packet_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Serial.packet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SignedWalk.lean  SHA256 8e3dcd8c94b81b2c081ee68a55e88399fbc5ee43c013d3236574aa4f633feac1
+replaying SignedWalk
+'SignedWalk.read_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.finite_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.finite_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.total_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.endpoint_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SizeBound.lean  SHA256 2577508ae327a526fd60a174339abe8e3b28bac191100af2c6eb4b6daa202585
+replaying SizeBound
+'SignedWalk.Circle.Radix.Size.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SizeData.lean  SHA256 aabc51d45f8545467e86250443150b3ef73248232840862e06811a74dfa18f5e
+replaying SizeData
+'SignedWalk.Circle.Radix.Size.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.den_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.star_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SizeFixed.lean  SHA256 4e23eee0d223c771724960f7bb41d8b3c17cc3afec7ea5fa25a8b647c8a34bff
+replaying SizeFixed
+'SignedWalk.Circle.Radix.Size.fixedRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.stockBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.smallChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SizeScale.lean  SHA256 60363bf3e788388acb4c0cbe9b4370ff51fadd9da64776153525e908ce726712
+replaying SizeScale
+'SignedWalk.Circle.Radix.Size.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.qBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Size.fits_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Spatial.lean  SHA256 773644250084a95e94ec381f62e6f6feafd892de48d1dccb23f4b5f3ebbee716
+replaying Spatial
+'SignedWalk.Circle.Radix.Edge.graph_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.graph_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StandardVol.lean  SHA256 320d600e2dcd440912f8dc95a79e330081a3e6673b14323f427e260d90934a21
+replaying StandardVol
+'SignedWalk.StandardVol.volume_dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.StandardVol.volume_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.StandardVol.hull_eq_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.StandardVol.volume_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TrigAngles.lean  SHA256 22fe7590b61f55ec12521929c53b49db8f483295149a537623fdfa2ed23f6595
+replaying TrigAngles
+'SignedWalk.Circle.Radix.Trig.finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.theta_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.error_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.real_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.encoded_sines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.eta_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.error_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TrigBounds.lean  SHA256 ce8af6c5a808008e00d6d5fa015fe1c3ee8903b476e5887f2e8dbef00b75841c
+replaying TrigBounds
+'SignedWalk.Circle.Radix.Trig.alpha_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.alpha_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.atan_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.alpha_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.eta_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.total_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.actual_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.angular_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TrigCode.lean  SHA256 8d4d51274c3054e36e53174b937542d077bcc4f52f20dffda92f3ea5a6fa3cfd
+replaying TrigCode
+'SignedWalk.Circle.Radix.Trig.half_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.turn_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.signed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.error_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.rational_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.chord_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.cos_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TrigNormalized.lean  SHA256 09cd7b2eadfa0808b473f1f8fb1a11119ba7316df8267cbcd2a847c4dda2be20
+replaying TrigNormalized
+'SignedWalk.Circle.Radix.Trig.normalized_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TrigSeparation.lean  SHA256 5d779c5e51f518bf2a7d22cb26d873cda02f446c8de6579949662da7e3fc40c7
+replaying TrigSeparation
+'SignedWalk.Circle.Radix.Trig.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Trig.real_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TrueVolume.lean  SHA256 66ab3ae5b5a560613a2ff4d12858d969fb14f6027f78a09271b333a8840b695d
+replaying TrueVolume
+'SignedWalk.Circle.Radix.Physical.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.actual_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.pattern_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Valuation.lean  SHA256 f18a2caa79d2253b0a5a92a316315e5fe8c4d97ee985798fc3dfbee818961a68
+replaying Valuation
+'SignedWalk.Circle.Radix.Measure.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Edge.volume_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Value.lean  SHA256 99203d985c047626764f170f75ff24acda2217ff452246df836e8bc5bbe81844
+replaying Value
+'SignedWalk.Circle.Radix.Input.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.last_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Code.maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Code.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VariableAngle.lean  SHA256 ae7333aa67e4b63d15b18fdff34ee428039a45d77bf7a8c4b1e9367201b4cb1e
+replaying VariableAngle
+'SignedWalk.Circle.VariableAngle.two_chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.read_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.variable_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.gap_of_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.near_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VariableChord.lean  SHA256 98ee83afcf2e40498ba87142cf36a6008a0d96ab39345170e45407e77a624ec7
+replaying VariableChord
+'SignedWalk.Circle.VariableAngle.turn_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.long_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.signed_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.VariableAngle.near_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Volume.lean  SHA256 461d57ada3f075a6df51a407070bbf8d9840888bdc12dc2fa759f59ae91a932e
+replaying Volume
+'SignedWalk.Circle.Radix.Physical.content_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Physical.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VolumeLaws.lean  SHA256 3ab97495e024e3ea82971ec3d5e0179138deebc73c3f241c4b93edc6f7f063d2
+replaying VolumeLaws
+'SignedWalk.Circle.Radix.Measure.finite_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Measure.lebesgue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Measure.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Winner.lean  SHA256 3ca06fcb8638d418463a2a577a64d0c8de707f4d3bcb7787cd5ad3c495812e2b
+replaying Winner
+'SignedWalk.Circle.Radix.Input.strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.last_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedWalk.Circle.Radix.Input.bar_to_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+

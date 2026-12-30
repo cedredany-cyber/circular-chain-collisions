@@ -1,0 +1,386 @@
+name = "KanaanCollisionReadout"
+version = "1.4.0"
+defaultTargets = ["ConstructionVerified"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "AdverseNoise"
+
+[[lean_lib]]
+name = "AngleScale"
+
+[[lean_lib]]
+name = "Bars"
+
+[[lean_lib]]
+name = "BarsLabels"
+
+[[lean_lib]]
+name = "BarsPoles"
+
+[[lean_lib]]
+name = "BarsRigidity"
+
+[[lean_lib]]
+name = "BinaryData"
+
+[[lean_lib]]
+name = "BitRotCode"
+
+[[lean_lib]]
+name = "BitRotHeight"
+
+[[lean_lib]]
+name = "BitRotWalk"
+
+[[lean_lib]]
+name = "BitRotation"
+
+[[lean_lib]]
+name = "Census"
+
+[[lean_lib]]
+name = "Certificate"
+
+[[lean_lib]]
+name = "Circle"
+
+[[lean_lib]]
+name = "Codes"
+
+[[lean_lib]]
+name = "CodesAdverse"
+
+[[lean_lib]]
+name = "CodesBridge"
+
+[[lean_lib]]
+name = "CodesForest"
+
+[[lean_lib]]
+name = "CodesGraph"
+
+[[lean_lib]]
+name = "CodesMatrix"
+
+[[lean_lib]]
+name = "CodesOrders"
+
+[[lean_lib]]
+name = "CodesReturn"
+
+[[lean_lib]]
+name = "CodesTotals"
+
+[[lean_lib]]
+name = "CollisionTheorem"
+
+[[lean_lib]]
+name = "Collisions"
+
+[[lean_lib]]
+name = "CollisionsVerified"
+
+[[lean_lib]]
+name = "Columns"
+
+[[lean_lib]]
+name = "ConstructionVerified"
+
+[[lean_lib]]
+name = "Coordinates"
+
+[[lean_lib]]
+name = "CoordinatesCuts"
+
+[[lean_lib]]
+name = "CoordinatesDet"
+
+[[lean_lib]]
+name = "CoordinatesFinite"
+
+[[lean_lib]]
+name = "CoordinatesHull"
+
+[[lean_lib]]
+name = "CostBuild"
+
+[[lean_lib]]
+name = "CostExec"
+
+[[lean_lib]]
+name = "CostGenerate"
+
+[[lean_lib]]
+name = "CostMachine"
+
+[[lean_lib]]
+name = "CostPacket"
+
+[[lean_lib]]
+name = "CostPost"
+
+[[lean_lib]]
+name = "CostPrelude"
+
+[[lean_lib]]
+name = "CostSearch"
+
+[[lean_lib]]
+name = "CostTotal"
+
+[[lean_lib]]
+name = "Count"
+
+[[lean_lib]]
+name = "DTree"
+
+[[lean_lib]]
+name = "DTreeConstruction"
+
+[[lean_lib]]
+name = "DTreeCount"
+
+[[lean_lib]]
+name = "DTreeFlex"
+
+[[lean_lib]]
+name = "DTreeMetric"
+
+[[lean_lib]]
+name = "DTreeSimplex"
+
+[[lean_lib]]
+name = "DataProof"
+
+[[lean_lib]]
+name = "Direct"
+
+[[lean_lib]]
+name = "DirectAnchor"
+
+[[lean_lib]]
+name = "DirectBase"
+
+[[lean_lib]]
+name = "DirectIsometry"
+
+[[lean_lib]]
+name = "DirectOrientation"
+
+[[lean_lib]]
+name = "DirectQuotient"
+
+[[lean_lib]]
+name = "DirectVolume"
+
+[[lean_lib]]
+name = "EdgeLevels"
+
+[[lean_lib]]
+name = "Encoder"
+
+[[lean_lib]]
+name = "Equal"
+
+[[lean_lib]]
+name = "Fibre"
+
+[[lean_lib]]
+name = "FlexBase"
+
+[[lean_lib]]
+name = "FlexMotion"
+
+[[lean_lib]]
+name = "FlexRigidity"
+
+[[lean_lib]]
+name = "Forest"
+
+[[lean_lib]]
+name = "Hull"
+
+[[lean_lib]]
+name = "HullArea"
+
+[[lean_lib]]
+name = "HullCenter"
+
+[[lean_lib]]
+name = "HullCertificate"
+
+[[lean_lib]]
+name = "HullCover"
+
+[[lean_lib]]
+name = "HullFan"
+
+[[lean_lib]]
+name = "HullJoin"
+
+[[lean_lib]]
+name = "HullLift"
+
+[[lean_lib]]
+name = "HullPoles"
+
+[[lean_lib]]
+name = "HullScale"
+
+[[lean_lib]]
+name = "HullSectors"
+
+[[lean_lib]]
+name = "HullTriangles"
+
+[[lean_lib]]
+name = "IntegerBars"
+
+[[lean_lib]]
+name = "IntegerBarsHull"
+
+[[lean_lib]]
+name = "IntegerBarsScale"
+
+[[lean_lib]]
+name = "Invariant"
+
+[[lean_lib]]
+name = "Joined"
+
+[[lean_lib]]
+name = "LebesgueBase"
+
+[[lean_lib]]
+name = "Levels"
+
+[[lean_lib]]
+name = "NoiseSup"
+
+[[lean_lib]]
+name = "Offset"
+
+[[lean_lib]]
+name = "PathProof"
+
+[[lean_lib]]
+name = "Perturbed"
+
+[[lean_lib]]
+name = "Physical"
+
+[[lean_lib]]
+name = "PhysicalCollision"
+
+[[lean_lib]]
+name = "PhysicalDirect"
+
+[[lean_lib]]
+name = "Polynomial"
+
+[[lean_lib]]
+name = "ProdCost"
+
+[[lean_lib]]
+name = "ProdCostCode"
+
+[[lean_lib]]
+name = "ProdCostRow"
+
+[[lean_lib]]
+name = "ProdCostRows"
+
+[[lean_lib]]
+name = "ProdCostStage"
+
+[[lean_lib]]
+name = "RealSets"
+
+[[lean_lib]]
+name = "RigidVolume"
+
+[[lean_lib]]
+name = "Rotations"
+
+[[lean_lib]]
+name = "Separation"
+
+[[lean_lib]]
+name = "Serial"
+
+[[lean_lib]]
+name = "SerialDegree"
+
+[[lean_lib]]
+name = "SerialGraph"
+
+[[lean_lib]]
+name = "SerialPolynomial"
+
+[[lean_lib]]
+name = "SerialTable"
+
+[[lean_lib]]
+name = "SignedWalk"
+
+[[lean_lib]]
+name = "SizeBound"
+
+[[lean_lib]]
+name = "SizeData"
+
+[[lean_lib]]
+name = "SizeFixed"
+
+[[lean_lib]]
+name = "SizeScale"
+
+[[lean_lib]]
+name = "Spatial"
+
+[[lean_lib]]
+name = "StandardVol"
+
+[[lean_lib]]
+name = "TrigAngles"
+
+[[lean_lib]]
+name = "TrigBounds"
+
+[[lean_lib]]
+name = "TrigCode"
+
+[[lean_lib]]
+name = "TrigNormalized"
+
+[[lean_lib]]
+name = "TrigSeparation"
+
+[[lean_lib]]
+name = "TrueVolume"
+
+[[lean_lib]]
+name = "Valuation"
+
+[[lean_lib]]
+name = "Value"
+
+[[lean_lib]]
+name = "VariableAngle"
+
+[[lean_lib]]
+name = "VariableChord"
+
+[[lean_lib]]
+name = "Volume"
+
+[[lean_lib]]
+name = "VolumeLaws"
+
+[[lean_lib]]
+name = "Winner"
