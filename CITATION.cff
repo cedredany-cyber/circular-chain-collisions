@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the versioned Hexagon preprint. See its record for authorship and AI disclosures."
+title: "Reading collisions from noisy circular chains and rigid frameworks"
+authors:
+  - family-names: Kanaan
+    given-names: Daniel
+    orcid: "https://orcid.org/0009-0006-5641-1345"
+repository-code: "https://github.com/cedredany-cyber/circular-chain-collisions"
+url: "https://hexagonmath.org/2612.13061v1"
+preferred-citation:
+  type: article
+  title: "Reading collisions from noisy circular chains and rigid frameworks"
+  authors:
+    - family-names: Kanaan
+      given-names: Daniel
+      orcid: "https://orcid.org/0009-0006-5641-1345"
+  year: 2026
+  url: "https://hexagonmath.org/2612.13061v1"
+  notes: "Preprint, Hexagon 2612.13061v1"
