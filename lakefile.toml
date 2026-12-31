@@ -1,0 +1,16 @@
+name = "circularChain"
+version = "1.0.0"
+defaultTargets = ["Solution", "Challenge"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+roots = ["SignedWalk", "Circle", "Bars", "Equal", "AngleScale", "VariableChord", "VariableAngle", "Solution"]

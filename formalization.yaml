@@ -1,0 +1,129 @@
+version: v0.4
+project:
+  name: Recovery of collisions from noisy circular chains
+  description: A labelled chain on a circle of radius R takes m signed steps with known unsigned
+    angles. The frame is free and the observed position of each vertex can move independently by
+    at most ε. Can one recover exactly which labels coincide? For m ≥ 2 and a common angle a strictly
+    between 0 and π, this is possible exactly when ε < R sin(a)/2. The threshold is unchanged if
+    the centre is observed with the same error bound. For variable angles we give two sufficient
+    conditions for recovery. We also prove that the planar radial and chord equations describe exactly
+    the signed walks, and that nondegenerate steps determine unique signs in fixed coordinates.
+  authors:
+  - Daniel Kanaan
+  responsible_maintainers:
+  - Daniel Kanaan
+  license: CC-BY-NC-SA-4.0
+classification:
+  arxiv:
+  - math.MG
+  - math.IT
+  msc2020:
+  - 52C25
+  - 94A40
+sources:
+- title: Reading collisions from noisy circular chains and rigid frameworks
+  authors:
+  - Daniel Kanaan
+  id: https://hexagonmath.org/2612.13061v1
+  type: paper
+  location: Theorem 1 and Proposition 2 in §1, signed circular steps and the radial and chord constraints
+    in §§1–2
+  relationship: formalizes
+  author_endorsement: participated
+  license: HEX NOAI 1.0
+  note: The paper and proof development form one research project. This version for Comparator has
+    its own licence and scope.
+- title: Function-correcting codes
+  authors:
+  - A. Lenz
+  - R. Bitar
+  - A. Wachter-Zeh
+  - E. Yaakobi
+  id: https://doi.org/10.1109/TIT.2023.3279768
+  note: The source paper relates decoding a function of the hidden word to function correction.
+    Here the observations are perturbed Euclidean positions.
+  type: paper
+  relationship: background
+related_formalizations:
+- id: https://github.com/cedredany-cyber/circular-chain-collisions/tree/4b95dc3c4ea4a2bb9f0c02356d8d1dfda0a6123d
+  relationship: adapts
+  note: Selected adaptation of the author's full companion development (126 modules). Five proof
+    modules and extracts of SignedWalk and Bars supply the geometry. Solution bridges the elementary
+    coordinate model to these lemmas. This branch is self-contained apart from Mathlib and its dependencies.
+    The linked revision remains available for the other results.
+status:
+  scope: The radius is positive and the order and unsigned angles are known exactly. A collision
+    is equality of labelled vertices. Edge crossings alone do not count. The observation space is
+    a metric space. A frame is a distance-preserving embedding of the Euclidean plane, whose existence
+    is assumed for the necessity direction. Recovery requires one decoder for every frame, sign
+    word and allowed perturbation. Without centre data, the auxiliary centre argument must be harmless
+    for every value. The comparison asks for all ordered pairs, including the trivial diagonal.
+    This is equivalent to the paper's unordered off-diagonal data.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI ChatGPT and Codex
+    tool_setup: Lean 4.36.0 and Mathlib v4.36.0. Codex also adapted the sources to the module system
+      and prepared the Challenge, Solution and metadata.
+    prompting_notes: Daniel requested systematic searches for errors, checks of prior work and machine
+      verification. He required a clear distinction between direction of the project and AI production.
+  notes: Daniel Kanaan initiated and directed the project, specified the research questions and
+    requested counterexamples, a literature review and formal verification. OpenAI ChatGPT and Codex
+    developed the mathematical arguments, examples and proofs, wrote the Lean code and the manuscript,
+    compared the literature and ran the checks. Kanaan reports no personal verification or understanding
+    of any part of the proofs. No independent human review is claimed.
+fidelity:
+  divergences: The physical error radius is nonnegative. The Lean implication also allows negative
+    ε, in which case there are no admissible observations. The variable-angle conditions are sufficient,
+    allow zero or one step, and require no observed centre. They do not determine the sharp general
+    threshold. The decoder is an existence assertion for exact real parameters. No finite precision
+    algorithm is claimed. This selection omits the prescribed linear forests, d-tree results, direct-isometry
+    counts, winning volumes, high-volume asymptotics, integer encoding and cost results from the
+    rest of the paper.
+review:
+  status: unchecked
+  notes: No independent review of the definitions or their correspondence to the article is claimed.
+    The reported counts refer to the proof development. Challenge has one intentional placeholder
+    per compared declaration.
+alignment:
+  statements:
+  - source: Hexagon 2612.13061v1, Theorem 1
+    lean: CircularChain.exact_threshold
+    module: Solution
+    status: formalized
+    note: With at least two steps of angle a in (0,π), recovery is equivalent to ε < R sin(a)/2.
+      Equality already allows ambiguity, both with and without a noisy centre. An externally fixed
+      frame is a different model.
+  - source: Hexagon 2612.13061v1, Proposition 2
+    lean: CircularChain.variable_gap
+    module: Solution
+    status: formalized
+    note: For consecutive angles a,b in (0,π), require 4ε < 2R sin((a+b)/2) − 2R sin(|a−b|/2) at
+      every adjacent pair. The two possible skipping chords can then be distinguished.
+  - source: Hexagon 2612.13061v1, Proposition 2
+    lean: CircularChain.near_quarter
+    module: Solution
+    status: formalized
+    note: The single inequality 2ε/R + ∑ⱼ |θⱼ − π/2| < 1 is sufficient, with angles in (0,π) measured
+      in radians.
+  - source: Hexagon 2612.13061v1, Signed-step model, §§1–2
+    lean: CircularChain.chain_iff
+    module: Solution
+    status: formalized
+    note: Pin the centre at the origin and the first label at (R,0). Radial distances R and consecutive
+      chord lengths R times the distance from (1,0) to (cos θ, sin θ) hold exactly for the signed
+      walks. Angles may be arbitrary and repeated vertices are allowed.
+  - source: Hexagon 2612.13061v1, Signed-step model, §§1–2
+    lean: CircularChain.chain_unique
+    module: Solution
+    status: formalized
+    note: If each angle is strictly between 0 and π, equality of all intrinsic positions determines
+      every sign used in the chain. This is uniqueness in the chosen coordinates, not recovery of
+      orientation from noisy data.
+acknowledgements: Lean and Mathlib contributors.

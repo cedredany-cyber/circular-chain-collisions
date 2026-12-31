@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CircularChain.exact_threshold",
+    "CircularChain.variable_gap",
+    "CircularChain.near_quarter",
+    "CircularChain.chain_iff",
+    "CircularChain.chain_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
